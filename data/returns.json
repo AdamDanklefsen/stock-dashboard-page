@@ -1,0 +1,228 @@
+{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-20T01:16:18Z",
+    "asOf":  "2026-12-18",
+    "priceBasis":  "adjusted_close",
+    "source":  "Yahoo Finance",
+    "windows":  [
+                    {
+                        "id":  "1D",
+                        "label":  "1 day",
+                        "periodsPerYear":  252
+                    },
+                    {
+                        "id":  "1W",
+                        "label":  "1 week",
+                        "periodsPerYear":  52
+                    },
+                    {
+                        "id":  "1M",
+                        "label":  "1 month",
+                        "periodsPerYear":  12
+                    },
+                    {
+                        "id":  "3M",
+                        "label":  "3 months",
+                        "periodsPerYear":  4
+                    },
+                    {
+                        "id":  "1Y",
+                        "label":  "1 year",
+                        "periodsPerYear":  1
+                    }
+                ],
+    "tickers":  [
+                    {
+                        "symbol":  "CAT",
+                        "name":  "Caterpillar Inc.",
+                        "error":  null,
+                        "lastClose":  571.11,
+                        "returns":  {
+                                        "1D":  {
+                                                   "annualized":  0.91449689730734463,
+                                                   "actual":  0.0025805257097892831,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-17",
+                                                   "startPrice":  569.6400146484375,
+                                                   "endPrice":  571.1099853515625
+                                               },
+                                        "1W":  {
+                                                   "annualized":  47.649901127627551,
+                                                   "actual":  0.0775660100972877,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-11",
+                                                   "startPrice":  530,
+                                                   "endPrice":  571.1099853515625
+                                               },
+                                        "1M":  {
+                                                   "annualized":  0.29969032707060528,
+                                                   "actual":  0.022084158757594841,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-11-18",
+                                                   "startPrice":  558.77001953125,
+                                                   "endPrice":  571.1099853515625
+                                               },
+                                        "3M":  {
+                                                   "annualized":  -0.74925458593261673,
+                                                   "actual":  -0.29236671979613771,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-09-18",
+                                                   "startPrice":  807.070556640625,
+                                                   "endPrice":  571.1099853515625
+                                               },
+                                        "1Y":  {
+                                                   "annualized":  0.017914494262590397,
+                                                   "actual":  0.017914494262590397,
+                                                   "status":  "ok",
+                                                   "startDate":  "2025-12-18",
+                                                   "startPrice":  561.05889892578125,
+                                                   "endPrice":  571.1099853515625
+                                               }
+                                    }
+                    },
+                    {
+                        "symbol":  "NVDA",
+                        "name":  "NVIDIA Corporation",
+                        "error":  null,
+                        "lastClose":  141.22,
+                        "returns":  {
+                                        "1D":  {
+                                                   "annualized":  508.17589742394614,
+                                                   "actual":  0.025041713299357227,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-17",
+                                                   "startPrice":  137.77000427246094,
+                                                   "endPrice":  141.22000122070313
+                                               },
+                                        "1W":  {
+                                                   "annualized":  199.79850725356295,
+                                                   "actual":  0.10734731100482597,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-11",
+                                                   "startPrice":  127.52999877929688,
+                                                   "endPrice":  141.22000122070313
+                                               },
+                                        "1M":  {
+                                                   "annualized":  -0.54213814342905331,
+                                                   "actual":  -0.063025283249007247,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-11-18",
+                                                   "startPrice":  150.7191162109375,
+                                                   "endPrice":  141.22000122070313
+                                               },
+                                        "3M":  {
+                                                   "annualized":  -0.83600305683046383,
+                                                   "actual":  -0.36363111290985994,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-09-18",
+                                                   "startPrice":  221.91531372070313,
+                                                   "endPrice":  141.22000122070313
+                                               },
+                                        "1Y":  {
+                                                   "annualized":  -0.18584643919087074,
+                                                   "actual":  -0.18584643919087074,
+                                                   "status":  "ok",
+                                                   "startDate":  "2025-12-18",
+                                                   "startPrice":  173.45622253417969,
+                                                   "endPrice":  141.22000122070313
+                                               }
+                                    }
+                    },
+                    {
+                        "symbol":  "CTAS",
+                        "name":  "Cintas Corporation",
+                        "error":  null,
+                        "lastClose":  224.49,
+                        "returns":  {
+                                        "1D":  {
+                                                   "annualized":  -0.63514795657013379,
+                                                   "actual":  -0.0039930515946648981,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-17",
+                                                   "startPrice":  225.38999938964844,
+                                                   "endPrice":  224.49000549316409
+                                               },
+                                        "1W":  {
+                                                   "annualized":  0.38445721508287978,
+                                                   "actual":  0.0062755353366583666,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-11",
+                                                   "startPrice":  223.08999633789065,
+                                                   "endPrice":  224.49000549316409
+                                               },
+                                        "1M":  {
+                                                   "annualized":  0.14321636692054729,
+                                                   "actual":  0.011216240960198576,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-11-18",
+                                                   "startPrice":  222,
+                                                   "endPrice":  224.49000549316409
+                                               },
+                                        "3M":  {
+                                                   "annualized":  0.67982353978087606,
+                                                   "actual":  0.13845512291290585,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-09-18",
+                                                   "startPrice":  197.18827819824219,
+                                                   "endPrice":  224.49000549316409
+                                               },
+                                        "1Y":  {
+                                                   "annualized":  0.19396698467801388,
+                                                   "actual":  0.19396698467801388,
+                                                   "status":  "ok",
+                                                   "startDate":  "2025-12-18",
+                                                   "startPrice":  188.02027893066409,
+                                                   "endPrice":  224.49000549316409
+                                               }
+                                    }
+                    },
+                    {
+                        "symbol":  "GOOG",
+                        "name":  "Alphabet Inc.",
+                        "error":  null,
+                        "lastClose":  278.61,
+                        "returns":  {
+                                        "1D":  {
+                                                   "annualized":  19.510181203327253,
+                                                   "actual":  0.012059924819606715,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-17",
+                                                   "startPrice":  275.29000854492188,
+                                                   "endPrice":  278.6099853515625
+                                               },
+                                        "1W":  {
+                                                   "annualized":  13.063495148827929,
+                                                   "actual":  0.052152561160202726,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-12-11",
+                                                   "startPrice":  264.79998779296875,
+                                                   "endPrice":  278.6099853515625
+                                               },
+                                        "1M":  {
+                                                   "annualized":  -0.015884597411521373,
+                                                   "actual":  -0.0013334526403346869,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-11-18",
+                                                   "startPrice":  278.98199462890625,
+                                                   "endPrice":  278.6099853515625
+                                               },
+                                        "3M":  {
+                                                   "annualized":  -0.5704233898500608,
+                                                   "actual":  -0.19041928062134561,
+                                                   "status":  "ok",
+                                                   "startDate":  "2026-09-18",
+                                                   "startPrice":  344.14108276367188,
+                                                   "endPrice":  278.6099853515625
+                                               },
+                                        "1Y":  {
+                                                   "annualized":  -0.08025248625213266,
+                                                   "actual":  -0.08025248625213266,
+                                                   "status":  "ok",
+                                                   "startDate":  "2025-12-18",
+                                                   "startPrice":  302.92007446289063,
+                                                   "endPrice":  278.6099853515625
+                                               }
+                                    }
+                    }
+                ]
+}

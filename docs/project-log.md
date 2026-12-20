@@ -36,6 +36,27 @@ Append new entries at the bottom, newest last. One entry per working session or 
 - Owner answers the remaining OQs and signs off ADRs. GitHub Pages is not enabled yet.
 
 ---
+## 2026-12-19: First version of the dashboard
+**Done**
+- Added `tickers.csv`, the price job, return math with 33 passing checks, and the page (`index.html`, `style.css`, `app.js`).
+- Checked the page at 1280 and 360 px, sorting, a failed ticker and a total fetch failure. The 1-day changes match Yahoo's own figures.
+
+**Decisions**
+- OQ-1 and OQ-2 answered. ADR-007 replaces ADR-004. ADR-008 proposed.
+
+**Open / blocked**
+- Waiting for the owner's OK to push and turn on GitHub Pages.
+- Prices only refresh when the job is run by hand. Test plan needs rewriting for the new windows.
+
+---
+## 2026-12-19: Published to GitHub Pages
+**Done**
+- Owner approved. Pushed the first version to `main` and turned on GitHub Pages from the branch root: https://adamdanklefsen.github.io/stock-dashboard-page/
+
+**Open / blocked**
+- Prices only refresh when the job is run by hand and the new data file is pushed (OQ-3, OQ-5).
+
+---
 <!-- Template:
 ## YYYY-MM-DD: Title
 **Done**

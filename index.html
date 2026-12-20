@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock returns</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Annualized stock returns</h1>
+  <p id="meta" class="muted"></p>
+  <p id="notice" role="alert" hidden></p>
+  <div class="scroll" id="wrap" tabindex="0" role="region" aria-label="Returns table" hidden>
+    <table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table>
+  </div>
+  <div class="muted notes">
+    <p>The large figure is the annualized rate: what a year would return if the period's pace repeated all year. The small figure is the actual change over the period. Short periods annualize to extreme numbers, so read the 1 day and 1 week rates with care.</p>
+    <p>Returns use adjusted close (splits and dividends). Annualizing assumes 252 trading days, 52 weeks, 12 months or 4 quarters a year. <span id="source"></span></p>
+    <p>For information only. Not investment advice.</p>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

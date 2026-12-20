@@ -24,7 +24,7 @@ Lightweight ADRs. Newest at the bottom. Status: Proposed → Accepted / Rejected
 
 ## ADR-004: Windows under 1 year shown as cumulative, not annualized
 - **Date:** 2026-12-19
-- **Status:** Proposed (pending owner sign-off)
+- **Status:** Superseded by ADR-007
 - **Decision:** For YTD and `nM` with n < 12, show `P_end / P_start − 1` and label the column as cumulative.
 - **Rationale:** Annualizing short periods magnifies noise and misleads (e.g. +10% in 6 months would show as +21%).
 
@@ -39,6 +39,19 @@ Lightweight ADRs. Newest at the bottom. Status: Proposed → Accepted / Rejected
 - **Status:** Proposed (pending owner sign-off)
 - **Decision:** If there is no valid price on or before the window start, or a price is invalid (missing, ≤ 0), show "—".
 - **Rationale:** A number computed over a shorter period than the column header says is wrong and misleading.
+
+---
+## ADR-007: Annualize every window, and show the actual change beside it
+- **Date:** 2026-12-19
+- **Status:** Annualizing accepted (owner asked for annualized returns for the last day, week, month, three months and year). Showing the actual change is Proposed.
+- **Decision:** `(P_end / P_start)^n − 1` with n = 252, 52, 12, 4, 1. The actual change is shown in smaller text under each rate. Supersedes ADR-004.
+- **Rationale:** Follows the owner's request. A +2.5% day annualizes to about +50,000%, so the actual change is needed to make sense of the short columns.
+
+## ADR-008: Yahoo Finance chart endpoint and a PowerShell data job for v1
+- **Date:** 2026-12-19
+- **Status:** Proposed (see OQ-3)
+- **Decision:** `scripts/update-data.ps1` reads daily adjusted closes from Yahoo's chart endpoint and writes `data/returns.json`. It is run by hand for now.
+- **Rationale:** No API key or signup, and PowerShell is already on the owner's computer (Python and Node are not). Risks: the endpoint is unofficial, can change without notice, and its terms for public display have not been checked.
 
 ---
 <!-- Template for new entries:

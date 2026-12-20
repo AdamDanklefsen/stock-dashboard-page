@@ -2,6 +2,8 @@
 
 **Status:** Draft | **Date:** 2026-12-19 | **Traces to:** requirements.md v0.1
 
+> **v1 note (2026-12-19):** the owner chose the windows 1D, 1W, 1M, 3M and 1Y, all annualized (ADR-007). Cases below that use YTD, 6M or multi-year windows, or that expect short windows to stay cumulative (TC-001 to TC-004, TC-006, TC-007, TC-012, TC-015b to TC-017, TC-019, TC-021, TC-023, TC-027, TC-029), do not match v1 as written and need rewriting. `tests/returns.tests.ps1` covers the v1 return math, start dates, price parsing and ticker cleanup.
+
 ## Conventions
 - **Types:** unit (pure functions: return math, date resolution, formatting), integration (data job + config + data file), e2e (browser against a fixture data file), manual.
 - Expected return values are decimal fractions, shown here as % rounded to 2 dp. Every number was checked with `python3`. Unit tests should assert within ±0.00005 of the exact value.
