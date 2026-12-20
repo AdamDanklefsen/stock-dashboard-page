@@ -1,15 +1,10 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-20T01:16:18Z",
+    "generatedAt":  "2026-12-20T03:11:40Z",
     "asOf":  "2026-12-18",
     "priceBasis":  "adjusted_close",
     "source":  "Yahoo Finance",
     "windows":  [
-                    {
-                        "id":  "1D",
-                        "label":  "1 day",
-                        "periodsPerYear":  252
-                    },
                     {
                         "id":  "1W",
                         "label":  "1 week",
@@ -38,14 +33,6 @@
                         "error":  null,
                         "lastClose":  571.11,
                         "returns":  {
-                                        "1D":  {
-                                                   "annualized":  0.91449689730734463,
-                                                   "actual":  0.0025805257097892831,
-                                                   "status":  "ok",
-                                                   "startDate":  "2026-12-17",
-                                                   "startPrice":  569.6400146484375,
-                                                   "endPrice":  571.1099853515625
-                                               },
                                         "1W":  {
                                                    "annualized":  47.649901127627551,
                                                    "actual":  0.0775660100972877,
@@ -86,14 +73,6 @@
                         "error":  null,
                         "lastClose":  141.22,
                         "returns":  {
-                                        "1D":  {
-                                                   "annualized":  508.17589742394614,
-                                                   "actual":  0.025041713299357227,
-                                                   "status":  "ok",
-                                                   "startDate":  "2026-12-17",
-                                                   "startPrice":  137.77000427246094,
-                                                   "endPrice":  141.22000122070313
-                                               },
                                         "1W":  {
                                                    "annualized":  199.79850725356295,
                                                    "actual":  0.10734731100482597,
@@ -134,14 +113,6 @@
                         "error":  null,
                         "lastClose":  224.49,
                         "returns":  {
-                                        "1D":  {
-                                                   "annualized":  -0.63514795657013379,
-                                                   "actual":  -0.0039930515946648981,
-                                                   "status":  "ok",
-                                                   "startDate":  "2026-12-17",
-                                                   "startPrice":  225.38999938964844,
-                                                   "endPrice":  224.49000549316409
-                                               },
                                         "1W":  {
                                                    "annualized":  0.38445721508287978,
                                                    "actual":  0.0062755353366583666,
@@ -182,14 +153,6 @@
                         "error":  null,
                         "lastClose":  278.61,
                         "returns":  {
-                                        "1D":  {
-                                                   "annualized":  19.510181203327253,
-                                                   "actual":  0.012059924819606715,
-                                                   "status":  "ok",
-                                                   "startDate":  "2026-12-17",
-                                                   "startPrice":  275.29000854492188,
-                                                   "endPrice":  278.6099853515625
-                                               },
                                         "1W":  {
                                                    "annualized":  13.063495148827929,
                                                    "actual":  0.052152561160202726,
@@ -215,11 +178,11 @@
                                                    "endPrice":  278.6099853515625
                                                },
                                         "1Y":  {
-                                                   "annualized":  -0.08025248625213266,
-                                                   "actual":  -0.08025248625213266,
+                                                   "annualized":  -0.080252393592478155,
+                                                   "actual":  -0.080252393592478155,
                                                    "status":  "ok",
                                                    "startDate":  "2025-12-18",
-                                                   "startPrice":  302.92007446289063,
+                                                   "startPrice":  302.9200439453125,
                                                    "endPrice":  278.6099853515625
                                                }
                                     }

@@ -2,7 +2,6 @@
 
 # PeriodsPerYear is the annualizing exponent: annualized = (end / start) ^ PeriodsPerYear - 1
 $ReturnWindows = @(
-    [pscustomobject]@{ id = '1D'; label = '1 day';    periodsPerYear = 252 }   # trading days in a year
     [pscustomobject]@{ id = '1W'; label = '1 week';   periodsPerYear = 52 }
     [pscustomobject]@{ id = '1M'; label = '1 month';  periodsPerYear = 12 }
     [pscustomobject]@{ id = '3M'; label = '3 months'; periodsPerYear = 4 }
@@ -26,10 +25,6 @@ function Get-TickerList([string]$Path) {
 # Returns the start row, or $null when there is not enough history.
 function Get-StartRow($Prices, [string]$WindowId) {
     $Prices = @($Prices)
-    if ($WindowId -eq '1D') {
-        if ($Prices.Count -lt 2) { return $null }
-        return $Prices[$Prices.Count - 2]
-    }
     $inv = [Globalization.CultureInfo]::InvariantCulture
     $end = [datetime]::ParseExact($Prices[-1].date, 'yyyy-MM-dd', $inv)
     $target = switch ($WindowId) {

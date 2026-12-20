@@ -43,9 +43,9 @@ Lightweight ADRs. Newest at the bottom. Status: Proposed → Accepted / Rejected
 ---
 ## ADR-007: Annualize every window, and show the actual change beside it
 - **Date:** 2026-12-19
-- **Status:** Annualizing accepted (owner asked for annualized returns for the last day, week, month, three months and year). Showing the actual change is Proposed.
-- **Decision:** `(P_end / P_start)^n − 1` with n = 252, 52, 12, 4, 1. The actual change is shown in smaller text under each rate. Supersedes ADR-004.
-- **Rationale:** Follows the owner's request. A +2.5% day annualizes to about +50,000%, so the actual change is needed to make sense of the short columns.
+- **Status:** Annualizing accepted (owner asked for annualized returns for the last day, week, month, three months and year; the day was dropped later on 2026-12-19). Showing the actual change is Proposed.
+- **Decision:** `(P_end / P_start)^n − 1` with n = 52, 12, 4, 1. The actual change is shown in smaller text under each rate. Supersedes ADR-004.
+- **Rationale:** Follows the owner's request. A +10.7% week annualizes to about +20,000%, so the actual change is needed to make sense of the short column.
 
 ## ADR-008: Yahoo Finance chart endpoint and a PowerShell data job for v1
 - **Date:** 2026-12-19

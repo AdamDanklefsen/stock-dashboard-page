@@ -3,7 +3,7 @@
 **Status:** Updated with the owner's tickers and windows; ADRs otherwise awaiting sign-off | **Date:** 2026-12-19 | **Author:** PM
 
 ## 1. Overview
-A static GitHub Pages website that shows a table of stock tickers with their returns over set time windows: last day, week, month, three months and year.
+A static GitHub Pages website that shows a table of stock tickers with their returns over set time windows: last week, month, three months and year.
 
 ## 2. Goals
 - Show one table of the owner's watchlist with returns per window, easy to read on desktop and phone.
@@ -38,11 +38,11 @@ GitHub Pages serves static files only. No server-side code can run on a request.
 | ID | Requirement | Priority | Acceptance criteria |
 |---|---|---|---|
 | FR-001 | **Configurable ticker list.** Tickers come from `tickers.csv` in the repo root (one `ticker` column). Starting list: CAT, NVDA, CTAS, GOOG. | Must | Adding or removing a line and re-running the data job adds or removes its row, with no code change. Duplicate tickers are reported and shown only once. Tickers are case-insensitive and shown uppercase. |
-| FR-002 | **Return windows**: 1D, 1W, 1M, 3M, 1Y, defined in one table at the top of `scripts/returns.ps1`. | Must | The page builds its columns from the windows in the data file. |
-| FR-003 | **Annualized return for every window**: `(P_end / P_start)^n − 1`, where n is periods per year: 252 for 1D, 52 for 1W, 12 for 1M, 4 for 3M, 1 for 1Y. | Must | Matches `tests/returns.tests.ps1`. |
+| FR-002 | **Return windows**: 1W, 1M, 3M, 1Y, defined in one table at the top of `scripts/returns.ps1`. | Must | The page builds its columns from the windows in the data file. |
+| FR-003 | **Annualized return for every window**: `(P_end / P_start)^n − 1`, where n is periods per year: 52 for 1W, 12 for 1M, 4 for 3M, 1 for 1Y. | Must | Matches `tests/returns.tests.ps1`. |
 | FR-004 | **The actual change is shown with each annualized rate**: `P_end / P_start − 1`, in smaller text, with a note that short windows annualize to extreme numbers. Replaces the v0.1 rule that windows under 1 year are never annualized (ADR-007). | Must | A 3M window with prices 100 then 110 shows +46.41% and "+10.00% actual". |
 | FR-005 | **Adjusted close.** All calculations use split- and dividend-adjusted close prices (total-return basis). The page says so in a footnote. | Must | The data file records `priceBasis: "adjusted_close"`. A footnote reads roughly "Returns use adjusted close (splits and dividends)". A ticker with a known split shows no artificial drop. |
-| FR-006 | **Window date resolution.** End date = latest completed trading day in the data (the "as-of" date). 1D starts at the previous trading day. Other windows start 7 days, 1 or 3 calendar months, or 1 year earlier. If that date does not exist, use the last day of that month. If it is not a trading day, use the **nearest prior trading day**. | Must | Matches the date test cases (weekend, holiday, leap day, month-end). |
+| FR-006 | **Window date resolution.** End date = latest completed trading day in the data (the "as-of" date). Windows start 7 days, 1 or 3 calendar months, or 1 year earlier. If that date does not exist, use the last day of that month. If it is not a trading day, use the **nearest prior trading day**. | Must | Matches the date test cases (weekend, holiday, leap day, month-end). |
 | FR-007 | **Insufficient history.** If the ticker has no price on or before the target start date, show "—" (em dash), never a number computed from a shorter period. | Must | A ticker that listed 2 years ago shows "—" for 3Y/5Y/10Y. A tooltip or `aria-label` says "Insufficient history". |
 | FR-008 | **Invalid prices.** A start or end price that is missing, zero, negative or non-numeric gives "—" for that cell, and the issue is logged in the data job output. | Must | See TC-008 to TC-011. No `NaN`, `Infinity` or `-100%` artifacts appear. |
 | FR-009 | **Sortable table.** Clicking a column header (ticker or any return column) sorts by it; clicking again reverses the order. "—" values always sort last, in either direction. | Must | Ticker sorts A–Z then Z–A. A return column sorts high to low then low to high. The active column and direction are shown visually and via `aria-sort`. |
@@ -130,8 +130,8 @@ The UI shows "—" whenever `status` is not `"ok"`.
 
 ## 9. Open questions for the owner
 - **OQ-1:** Answered 2026-12-19: CAT, NVDA, CTAS, GOOG for now, in `tickers.csv`.
-- **OQ-2:** Answered 2026-12-19: last day, week, month, three months and year, all annualized.
-- **OQ-3:** Data source: v1 reads the unofficial, keyless Yahoo Finance chart endpoint, run by hand. Is that acceptable long term, and should a scheduled GitHub Actions job run it?
+- **OQ-2:** Answered 2026-12-19: last week, month, three months and year, all annualized. The 1-day window was dropped the same day at the owner's request.
+- **OQ-3:** The owner wants prices to load fresh on each page refresh, not on a schedule. Yahoo's endpoint sends no CORS header, so browsers block it from our page (tested from the live site). Options: a small relay such as a Cloudflare Worker, or a provider whose API key would be public.
 - **OQ-4:** Answered 2026-12-19: public repo.
 - **OQ-5:** How often should data refresh? (Proposed: once per weekday after US market close.)
 - **OQ-6:** US-listed tickers only, or international/other currencies too? (Affects the trading calendar and FX handling.)

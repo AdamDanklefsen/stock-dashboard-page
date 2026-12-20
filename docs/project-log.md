@@ -57,6 +57,15 @@ Append new entries at the bottom, newest last. One entry per working session or 
 - Prices only refresh when the job is run by hand and the new data file is pushed (OQ-3, OQ-5).
 
 ---
+## 2026-12-19: 1-day window removed
+**Done**
+- Removed the 1-day column at the owner's request.
+- Tested fetching prices straight from the live page: the browser blocks Yahoo because it sends no CORS header.
+
+**Open / blocked**
+- Owner wants prices to load on each page refresh. Waiting for a choice of relay or provider (OQ-3).
+
+---
 <!-- Template:
 ## YYYY-MM-DD: Title
 **Done**
